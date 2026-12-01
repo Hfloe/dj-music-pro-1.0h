@@ -20,7 +20,7 @@
         </service>
 
         <provider
-            android:name="androidx.core.content.FileProvider"
+            android:name="com.djmusicpro.plugin.djfileprovider"
             android:authorities="${applicationId}.djfileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
